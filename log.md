@@ -1,6 +1,6 @@
 # History log
 ===========
-
+```
   500  sudo apt update
   501  sudo apt install     ca-certificates     curl     gnupg     lsb-release
   502  sudo install -m 0755 -d /etc/apt/keyrings
@@ -71,7 +71,7 @@
   567  docker ps -a
   568  docker run -d --name hello_asp -p 8080:8080 hello_aspdotnet
   569  docker ps
-
+```
 
 ## how to install dotnet in wsl2 from tar.gz
 
