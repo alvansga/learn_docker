@@ -22,6 +22,7 @@ var summaries = new[]
 
 app.MapGet("/", () =>
 {
+    Console.WriteLine("Endpoint / dipanggil");
     return "Hello World from ASP.NET 10";
 });
 

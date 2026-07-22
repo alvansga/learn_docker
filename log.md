@@ -71,6 +71,16 @@
   567  docker ps -a
   568  docker run -d --name hello_asp -p 8080:8080 hello_aspdotnet
   569  docker ps
+
+//modifikasi backend software, lalu build image docker ulang, stop dan remove container, create container ulang dgn docker run
+
+  650  docker build -t hello_aspdotnet_image .
+  651  docker ps
+  652  docker stop hello_asp; docker rm hello_asp
+  653  docker run -d --name hello_asp -p 8080:8080 hello_aspdotnet_image
+  654  docker logs hello_asp
+  655  history | grep -n 20
+  656  history | tail -n 20
 ```
 
 ## how to install dotnet in wsl2 from tar.gz
